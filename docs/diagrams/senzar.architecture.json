@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Senzar — Agroindustrial Export Traceability",
+    "output": "docs/diagrams/senzar.architecture.html",
+    "quality_profile": "showcase",
+    "locale": "en",
+    "repository": {
+      "url": "https://github.com/arkelythex/senzar",
+      "revision": "3d4e5cdcd05f101e355eb513332cc2d53b77b19f"
+    }
+  },
+  "components": [
+    {
+      "id": "exporter",
+      "type": "external",
+      "label": "Agro Exporter",
+      "sublabel": "Operations Team",
+      "pos": [
+        40,
+        210
+      ],
+      "size": [
+        135,
+        62
+      ]
+    },
+    {
+      "id": "shell",
+      "type": "frontend",
+      "label": "App Shell",
+      "sublabel": "App.tsx · Sidebar · Header",
+      "pos": [
+        265,
+        210
+      ],
+      "size": [
+        175,
+        62
+      ],
+      "sources": [
+        {
+          "path": "App.tsx"
+        },
+        {
+          "path": "components/Sidebar.tsx"
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "type": "frontend",
+      "label": "Smart Entry & Lots",
+      "sublabel": "SmartEntry · Logistics",
+      "pos": [
+        535,
+        210
+      ],
+      "size": [
+        175,
+        62
+      ],
+      "sources": [
+        {
+          "path": "screens/SmartEntryScreen.tsx"
+        },
+        {
+          "path": "screens/LogisticsScreen.tsx"
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "type": "frontend",
+      "label": "Dashboard & Reports",
+      "sublabel": "metrics · export docs",
+      "pos": [
+        805,
+        210
+      ],
+      "size": [
+        175,
+        62
+      ],
+      "sources": [
+        {
+          "path": "screens/DashboardScreen.tsx"
+        },
+        {
+          "path": "screens/ReportsScreen.tsx"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "type": "security",
+      "label": "Audit Trail",
+      "sublabel": "AuditScreen · edge cases",
+      "pos": [
+        535,
+        60
+      ],
+      "size": [
+        175,
+        60
+      ],
+      "sources": [
+        {
+          "path": "screens/AuditScreen.tsx"
+        },
+        {
+          "path": "docs/Edge-Cases.md"
+        }
+      ]
+    },
+    {
+      "id": "spec",
+      "type": "database",
+      "label": "Core Spec & Config",
+      "sublabel": "SPEC-001 · Settings",
+      "pos": [
+        535,
+        360
+      ],
+      "size": [
+        175,
+        60
+      ],
+      "sources": [
+        {
+          "path": "docs/SPEC-001-Core.md"
+        },
+        {
+          "path": "screens/SettingsScreen.tsx"
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "Senzar React + TypeScript Client",
+      "wraps": [
+        "shell",
+        "entry",
+        "reports",
+        "audit",
+        "spec"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "exp-shell",
+      "from": "exporter",
+      "to": "shell",
+      "label": "navigate",
+      "variant": "emphasis"
+    },
+    {
+      "id": "shell-entry",
+      "from": "shell",
+      "to": "entry",
+      "label": "capture lots",
+      "variant": "emphasis"
+    },
+    {
+      "id": "audit-entry",
+      "from": "audit",
+      "to": "entry",
+      "label": "verify",
+      "variant": "security",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "entry-spec",
+      "from": "entry",
+      "to": "spec",
+      "label": "rules",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "entry-reports",
+      "from": "entry",
+      "to": "reports",
+      "label": "export view",
+      "variant": "emphasis"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "End-to-End Traceability",
+      "items": [
+        "Dedicated screens for Smart Entry, Logistics, Dashboard, Reports, Audit, and Settings",
+        "Designed for Peruvian agroindustrial export workflows"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Specification-Driven",
+      "items": [
+        "Core behavior and edge cases documented under docs/SPEC-001-Core.md and docs/Architecture.md"
+      ]
+    }
+  ]
+}
