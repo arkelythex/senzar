@@ -10,8 +10,8 @@ export const Header: React.FC = () => {
             <Icon name="eco" className="text-[28px]" />
           </div>
           <div>
-            <h1 className="text-xl font-bold tracking-tight text-accent leading-none">AgroTrace</h1>
-            <p className="text-xs text-gray-500 font-medium mt-0.5">Fundo San José - Campaña 2024</p>
+            <h1 className="text-xl font-bold tracking-tight text-accent leading-none">Senzar</h1>
+            <p className="text-xs text-gray-500 font-medium mt-0.5">Fundo San José — Campaña 2026</p>
           </div>
         </div>
         

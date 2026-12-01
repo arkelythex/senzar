@@ -81,10 +81,10 @@ export const ReportsScreen: React.FC = () => {
               </thead>
               <tbody className="divide-y divide-gray-100 text-sm">
                 {[
-                  { id: 'EXP-2024-001', type: 'Certificado Fitosanitario', date: '14 Oct 2024', status: 'approved' },
-                  { id: 'EXP-2024-002', type: 'Certificado de Origen', date: '13 Oct 2024', status: 'pending' },
-                  { id: 'INT-2024-089', type: 'Reporte Inspección', date: '12 Oct 2024', status: 'approved' },
-                  { id: 'EXP-2024-003', type: 'Certificado Fitosanitario', date: '10 Oct 2024', status: 'rejected' },
+                  { id: 'EXP-2026-001', type: 'Certificado Fitosanitario', date: '14 Oct 2026', status: 'approved' },
+                  { id: 'EXP-2026-002', type: 'Certificado de Origen', date: '13 Oct 2026', status: 'pending' },
+                  { id: 'INT-2026-089', type: 'Reporte Inspección', date: '12 Oct 2026', status: 'approved' },
+                  { id: 'EXP-2026-003', type: 'Certificado Fitosanitario', date: '10 Oct 2026', status: 'rejected' },
                 ].map((doc) => (
                   <tr key={doc.id} className="hover:bg-gray-50 transition-colors">
                     <td className="px-6 py-4 font-medium text-gray-900">{doc.id}</td>

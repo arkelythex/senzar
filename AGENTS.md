@@ -1,4 +1,4 @@
-# EdgeTraz Agro — Coding Standards & GGA Review Rules
+# Senzar — Coding Standards & GGA Review Rules
 
 > **Última actualización**: 2026-06-29
 > Estas reglas son aplicadas por Gentleman Guardian Angel (gga) en cada commit y PR.
