@@ -21,7 +21,7 @@ export const SettingsScreen: React.FC = () => {
               </div>
               <div className="space-y-2">
                 <label className="block text-sm font-bold text-gray-700">Código SENASA</label>
-                <input type="text" defaultValue="SEN-2024-8829" className="w-full px-4 py-2 border border-gray-300 rounded-lg bg-gray-50 text-gray-600 cursor-not-allowed" disabled />
+                <input type="text" defaultValue="SEN-2026-8829" className="w-full px-4 py-2 border border-gray-300 rounded-lg bg-gray-50 text-gray-600 cursor-not-allowed" disabled />
               </div>
               <div className="space-y-2 md:col-span-2">
                 <label className="block text-sm font-bold text-gray-700">Dirección Fiscal</label>

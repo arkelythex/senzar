@@ -3,10 +3,10 @@ import { Icon } from '../components/Icon';
 import { AuditRecord } from '../types';
 
 const AUDIT_DATA: AuditRecord[] = [
-  { id: '#4023', lotId: 'Mango Kent', crop: 'Mango Kent', date: '14 Oct, 2024', time: '08:30 AM', compliance: 100, status: 'listo', senasaStatus: 'ok' },
-  { id: '#4024', lotId: 'Red Globe', crop: 'Red Globe', date: '14 Oct, 2024', time: '10:15 AM', compliance: 85, status: 'falta-firma', senasaStatus: 'pendiente' },
-  { id: '#4025', lotId: 'Mango Edward', crop: 'Mango Edward', date: '13 Oct, 2024', time: '04:45 PM', compliance: 90, status: 'falta-foto', senasaStatus: 'pendiente' },
-  { id: '#4022', lotId: 'Mango Kent', crop: 'Mango Kent', date: '13 Oct, 2024', time: '02:20 PM', compliance: 100, status: 'listo', senasaStatus: 'ok' },
+  { id: '#4023', lotId: 'Mango Kent', crop: 'Mango Kent', date: '14 Oct, 2026', time: '08:30 AM', compliance: 100, status: 'listo', senasaStatus: 'ok' },
+  { id: '#4024', lotId: 'Red Globe', crop: 'Red Globe', date: '14 Oct, 2026', time: '10:15 AM', compliance: 85, status: 'falta-firma', senasaStatus: 'pendiente' },
+  { id: '#4025', lotId: 'Mango Edward', crop: 'Mango Edward', date: '13 Oct, 2026', time: '04:45 PM', compliance: 90, status: 'falta-foto', senasaStatus: 'pendiente' },
+  { id: '#4022', lotId: 'Mango Kent', crop: 'Mango Kent', date: '13 Oct, 2026', time: '02:20 PM', compliance: 100, status: 'listo', senasaStatus: 'ok' },
 ];
 
 export const AuditScreen: React.FC = () => {
@@ -185,7 +185,7 @@ export const AuditScreen: React.FC = () => {
             </div>
             <div className="flex justify-between items-start border-b border-gray-200 pb-4">
               <div className="font-bold text-xs uppercase">Reporte Técnico<br/>AgroExport SAC</div>
-              <div className="text-right">Ref: #4023<br/>14/10/2024</div>
+              <div className="text-right">Ref: #4023<br/>14/10/2026</div>
             </div>
             <div className="space-y-2">
               <div className="font-bold bg-slate-100 p-1">1. Datos del Lote</div>

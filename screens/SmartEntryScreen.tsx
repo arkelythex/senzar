@@ -32,7 +32,9 @@ export const SmartEntryScreen: React.FC<SmartEntryScreenProps> = ({ onBack }) =>
                 <p className="text-sm font-bold text-gray-900">Carlos M.</p>
                 <p className="text-xs text-gray-500">Supervisor de Campo</p>
               </div>
-              <div className="h-10 w-10 rounded-full bg-cover bg-center border-2 border-primary" style={{backgroundImage: "url('https://picsum.photos/100/100')"}}></div>
+              <div className="h-10 w-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm border-2 border-primary">
+                CM
+              </div>
             </div>
           </div>
         </div>

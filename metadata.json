@@ -1,5 +1,5 @@
 {
-  "name": "AgroTrace",
-  "description": "Comprehensive agricultural management system featuring dashboard analytics, phytosanitary registry wizards, and pre-export audit logs.",
+  "name": "Senzar",
+  "description": "Agro-industrial export traceability prototype featuring lot analytics, offline-ready phytosanitary wizards, pre-export SENASA audit logs, and cold-chain logistics monitoring.",
   "requestFramePermissions": []
 }
